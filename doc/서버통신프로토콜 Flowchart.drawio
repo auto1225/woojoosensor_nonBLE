@@ -1,0 +1,1992 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.4 Chrome/128.0.6613.186 Electron/32.2.5 Safari/537.36" version="26.0.4">
+  <diagram name="페이지-1" id="AgTJJ_vQUkXtsQYuVBE-">
+    <mxGraphModel dx="2363" dy="2055" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-42" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;opacity=50;" parent="1" vertex="1">
+          <mxGeometry x="2502" y="122" width="2429" height="1023.5" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-132" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;opacity=50;" parent="1" vertex="1">
+          <mxGeometry x="840" y="127" width="1625" height="965" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-29" value="주차센서" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="910" y="295" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-30" value="Network server&lt;br&gt;(Chirpstack V4)" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="1182" y="295" width="126" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-31" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="910" y="815" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="QZemCSryfNd61eR5epnQ-29" target="QZemCSryfNd61eR5epnQ-31" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-33" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="1185" y="815" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="QZemCSryfNd61eR5epnQ-30" target="QZemCSryfNd61eR5epnQ-33" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-35" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="970" y="405" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-36" value="Send to server: 0x36 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;exitX=1;exitY=0;exitDx=0;exitDy=5;exitPerimeter=0;" parent="1" source="QZemCSryfNd61eR5epnQ-35" target="QZemCSryfNd61eR5epnQ-37" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="990" y="405" as="sourcePoint" />
+            <mxPoint x="1050" y="405" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-37" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="415" width="10" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-38" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="970" y="505" width="10" height="157" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-39" value="waiting....&lt;br&gt;data receive timing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" parent="1" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="980" y="615" as="sourcePoint" />
+            <mxPoint x="980" y="631" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1060" y="615" />
+              <mxPoint x="1060" y="631" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-44" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="970" y="705" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-45" value="Sleep &amp;amp; sensing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" parent="1" source="QZemCSryfNd61eR5epnQ-44" target="QZemCSryfNd61eR5epnQ-44" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="1090" y="784.17" as="sourcePoint" />
+            <mxPoint x="1010" y="784.17" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1060" y="705" />
+              <mxPoint x="1060" y="792" />
+              <mxPoint x="1022" y="792" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-46" value="&lt;h1&gt;주차센서 LoRaWAN version 서버통신 시나리오&lt;/h1&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;" style="text;html=1;strokeColor=none;fillColor=none;spacing=5;spacingTop=-20;whiteSpace=wrap;overflow=hidden;rounded=0;container=0;" parent="1" vertex="1">
+          <mxGeometry x="906" y="133" width="555" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-47" value="Server" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="1453" y="295" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-48" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="1453" y="815" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="QZemCSryfNd61eR5epnQ-47" target="QZemCSryfNd61eR5epnQ-48" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-50" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="1503" y="436" width="10" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-52" value="Send to server: 0x36 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;exitX=1.057;exitY=0.073;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="QZemCSryfNd61eR5epnQ-37" target="QZemCSryfNd61eR5epnQ-50" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="1307" y="425" as="sourcePoint" />
+            <mxPoint x="1600" y="430" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-53" value="Finish send to sensor: 0x38 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;entryX=1;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" parent="1" source="QZemCSryfNd61eR5epnQ-50" target="QZemCSryfNd61eR5epnQ-55" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="1492" y="543" as="sourcePoint" />
+            <mxPoint x="1252" y="592" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-55" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="561" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-56" value="send dummy: 0x37 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;" parent="1" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="981" y="593" as="sourcePoint" />
+            <mxPoint x="1241" y="593" as="targetPoint" />
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1050" y="593" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-58" value="Finish send to sensor: 0x38 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;entryX=0.64;entryY=1.013;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="QZemCSryfNd61eR5epnQ-55" target="QZemCSryfNd61eR5epnQ-38" edge="1">
+          <mxGeometry x="-0.0022" width="60" relative="1" as="geometry">
+            <mxPoint x="1273" y="612" as="sourcePoint" />
+            <mxPoint x="1053" y="630" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-82" value="&lt;h1&gt;1안&lt;/h1&gt;" style="text;html=1;strokeColor=none;fillColor=none;spacing=5;spacingTop=-20;whiteSpace=wrap;overflow=hidden;rounded=0;container=0;" parent="1" vertex="1">
+          <mxGeometry x="910" y="233" width="555" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-83" value="주차센서" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="1733" y="295" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-84" value="Network server&lt;br&gt;(Chirpstack V4)" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="2005" y="295" width="126" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-85" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="1733" y="598" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-86" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="QZemCSryfNd61eR5epnQ-83" target="QZemCSryfNd61eR5epnQ-85" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-87" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="2008" y="598" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-88" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="QZemCSryfNd61eR5epnQ-84" target="QZemCSryfNd61eR5epnQ-87" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-89" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="1793" y="405" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-90" value="Send to server: 0x36 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;exitX=1;exitY=0;exitDx=0;exitDy=5;exitPerimeter=0;" parent="1" source="QZemCSryfNd61eR5epnQ-89" target="QZemCSryfNd61eR5epnQ-91" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="1813" y="405" as="sourcePoint" />
+            <mxPoint x="1873" y="405" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-91" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="2063" y="415" width="10" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-94" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="1793" y="454" width="10" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-95" value="Sleep &amp;amp; sensing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" parent="1" source="QZemCSryfNd61eR5epnQ-94" target="QZemCSryfNd61eR5epnQ-94" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="1913" y="567.17" as="sourcePoint" />
+            <mxPoint x="1833" y="567.17" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1885" y="455" />
+              <mxPoint x="1883" y="575" />
+              <mxPoint x="1845" y="575" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-96" value="Server" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="2276" y="295" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-97" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="2276" y="598" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-98" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="QZemCSryfNd61eR5epnQ-96" target="QZemCSryfNd61eR5epnQ-97" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-99" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="2326" y="436" width="10" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-100" value="Send to server: 0x36 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;exitX=1.057;exitY=0.073;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="QZemCSryfNd61eR5epnQ-91" target="QZemCSryfNd61eR5epnQ-99" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="2130" y="425" as="sourcePoint" />
+            <mxPoint x="2423" y="430" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-105" value="&lt;h1&gt;2안&lt;/h1&gt;" style="text;html=1;strokeColor=none;fillColor=none;spacing=5;spacingTop=-20;whiteSpace=wrap;overflow=hidden;rounded=0;container=0;" parent="1" vertex="1">
+          <mxGeometry x="1733" y="233" width="555" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-106" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="519" width="10" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-107" value="send dummy: 0x37 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;" parent="1" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="981" y="521" as="sourcePoint" />
+            <mxPoint x="1241" y="521" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-108" value="waiting....&lt;br&gt;data receive timing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" parent="1" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="980" y="544.5" as="sourcePoint" />
+            <mxPoint x="980" y="560.5" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1060" y="544.5" />
+              <mxPoint x="1060" y="560.5" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-1" value="" style="group" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="-782" y="216" width="682" height="884" as="geometry" />
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;opacity=50;" parent="ITkLqHYYQqf9oNT-wOq6-1" vertex="1">
+          <mxGeometry width="682" height="804" as="geometry" />
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-3" value="주차센서" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1" parent="ITkLqHYYQqf9oNT-wOq6-1" vertex="1">
+          <mxGeometry x="9" y="76" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-4" value="서버" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1" parent="ITkLqHYYQqf9oNT-wOq6-1" vertex="1">
+          <mxGeometry x="549" y="76" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-5" value="" style="rounded=1;whiteSpace=wrap;html=1;" parent="ITkLqHYYQqf9oNT-wOq6-1" vertex="1">
+          <mxGeometry x="9" y="700" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="ITkLqHYYQqf9oNT-wOq6-1" source="ITkLqHYYQqf9oNT-wOq6-3" target="ITkLqHYYQqf9oNT-wOq6-5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-7" value="" style="rounded=1;whiteSpace=wrap;html=1;" parent="ITkLqHYYQqf9oNT-wOq6-1" vertex="1">
+          <mxGeometry x="549" y="700" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="ITkLqHYYQqf9oNT-wOq6-1" source="ITkLqHYYQqf9oNT-wOq6-4" target="ITkLqHYYQqf9oNT-wOq6-7" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-9" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="ITkLqHYYQqf9oNT-wOq6-1" vertex="1">
+          <mxGeometry x="69" y="186" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-10" value="Send to server: 0x33 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;exitX=1;exitY=0;exitDx=0;exitDy=5;exitPerimeter=0;" parent="ITkLqHYYQqf9oNT-wOq6-1" source="ITkLqHYYQqf9oNT-wOq6-9" target="ITkLqHYYQqf9oNT-wOq6-11" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="89" y="186" as="sourcePoint" />
+            <mxPoint x="149" y="186" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-11" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="ITkLqHYYQqf9oNT-wOq6-1" vertex="1">
+          <mxGeometry x="599" y="196" width="10" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-12" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="ITkLqHYYQqf9oNT-wOq6-1" vertex="1">
+          <mxGeometry x="69" y="256" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-13" value="waiting&lt;br&gt;resp_to sensor : 0x034" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" parent="ITkLqHYYQqf9oNT-wOq6-1" source="ITkLqHYYQqf9oNT-wOq6-12" target="ITkLqHYYQqf9oNT-wOq6-12" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="189" y="335.16999999999996" as="sourcePoint" />
+            <mxPoint x="109" y="335.16999999999996" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="159" y="256" />
+              <mxPoint x="159" y="331" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-14" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="ITkLqHYYQqf9oNT-wOq6-1" vertex="1">
+          <mxGeometry x="69" y="386" width="10" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-15" value="Resp to sensor: 0x34(성공 OR 실패)&amp;nbsp;" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;exitPerimeter=0;entryX=1;entryY=1;entryDx=0;entryDy=-5;entryPerimeter=0;fontStyle=1" parent="ITkLqHYYQqf9oNT-wOq6-1" source="ITkLqHYYQqf9oNT-wOq6-11" target="ITkLqHYYQqf9oNT-wOq6-12" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="449" y="326" as="sourcePoint" />
+            <mxPoint x="509" y="326" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-16" value="Finish Send to server: 0x35 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;entryX=0;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;exitX=1;exitY=0;exitDx=0;exitDy=5;exitPerimeter=0;" parent="ITkLqHYYQqf9oNT-wOq6-1" source="ITkLqHYYQqf9oNT-wOq6-14" target="ITkLqHYYQqf9oNT-wOq6-17" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="89" y="461" as="sourcePoint" />
+            <mxPoint x="569" y="386" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-17" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="ITkLqHYYQqf9oNT-wOq6-1" vertex="1">
+          <mxGeometry x="599" y="396" width="10" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-18" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="ITkLqHYYQqf9oNT-wOq6-1" vertex="1">
+          <mxGeometry x="69" y="560" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-19" value="Sleep &amp;amp; sensing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" parent="ITkLqHYYQqf9oNT-wOq6-1" source="ITkLqHYYQqf9oNT-wOq6-18" target="ITkLqHYYQqf9oNT-wOq6-18" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="189" y="639.17" as="sourcePoint" />
+            <mxPoint x="109" y="639.17" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="159" y="560" />
+              <mxPoint x="159" y="647" />
+              <mxPoint x="121" y="647" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-20" value="&lt;h1&gt;주차센서 NB-IoT version 서버통신 시나리오&lt;/h1&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;" style="text;html=1;strokeColor=none;fillColor=none;spacing=5;spacingTop=-20;whiteSpace=wrap;overflow=hidden;rounded=0;" parent="ITkLqHYYQqf9oNT-wOq6-1" vertex="1">
+          <mxGeometry x="9" y="11" width="515" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-21" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="ITkLqHYYQqf9oNT-wOq6-1" vertex="1">
+          <mxGeometry x="69" y="497" width="10" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-22" value="TCP socket Close" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" parent="ITkLqHYYQqf9oNT-wOq6-1" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="81" y="498" as="sourcePoint" />
+            <mxPoint x="81" y="547" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="155" y="498" />
+              <mxPoint x="155" y="546" />
+              <mxPoint x="139" y="547" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-25" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;opacity=50;container=0;" parent="1" vertex="1">
+          <mxGeometry x="91.5" y="191" width="682" height="929" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-1" value="주차센서" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="100" y="290" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-2" value="서버" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="640" y="290" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-3" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="100" y="1040" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="QZemCSryfNd61eR5epnQ-1" target="QZemCSryfNd61eR5epnQ-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-4" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="640" y="1040" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="QZemCSryfNd61eR5epnQ-2" target="QZemCSryfNd61eR5epnQ-4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-7" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="160" y="400" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-8" value="Send to server: 0x33 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;exitX=1;exitY=0;exitDx=0;exitDy=5;exitPerimeter=0;" parent="1" source="QZemCSryfNd61eR5epnQ-7" target="QZemCSryfNd61eR5epnQ-9" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="180" y="400" as="sourcePoint" />
+            <mxPoint x="240" y="400" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-9" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="690" y="410" width="10" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-10" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="160" y="470" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-11" value="waiting&lt;br&gt;resp_to sensor : 0x34" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" parent="1" source="QZemCSryfNd61eR5epnQ-10" target="QZemCSryfNd61eR5epnQ-10" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="280" y="549.17" as="sourcePoint" />
+            <mxPoint x="200" y="549.17" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="250" y="470" />
+              <mxPoint x="250" y="545" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-12" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="160" y="776" width="10" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-13" value="Resp to sensor: 0x34 &amp;amp; OTA send Flag set" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;exitPerimeter=0;entryX=1;entryY=1;entryDx=0;entryDy=-5;entryPerimeter=0;fontStyle=1" parent="1" source="QZemCSryfNd61eR5epnQ-9" target="QZemCSryfNd61eR5epnQ-10" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="540" y="540" as="sourcePoint" />
+            <mxPoint x="600" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-14" value="Finish Send to server: 0x36 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;entryX=0;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;exitX=1;exitY=0;exitDx=0;exitDy=5;exitPerimeter=0;" parent="1" source="QZemCSryfNd61eR5epnQ-12" target="QZemCSryfNd61eR5epnQ-15" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="180" y="834" as="sourcePoint" />
+            <mxPoint x="660" y="759" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-15" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="690" y="800" width="10" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-20" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="160" y="882" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-21" value="Sleep &amp;amp; sensing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" parent="1" source="QZemCSryfNd61eR5epnQ-20" target="QZemCSryfNd61eR5epnQ-20" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="280" y="961.1700000000001" as="sourcePoint" />
+            <mxPoint x="200" y="961.1700000000001" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="250" y="882" />
+              <mxPoint x="250" y="969" />
+              <mxPoint x="212" y="969" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QZemCSryfNd61eR5epnQ-22" value="&lt;h1&gt;주차센서 NB-IoT version 서버통신 시나리오&lt;/h1&gt;&lt;h1 style=&quot;border-color: var(--border-color);&quot;&gt;modified:2024.05.23&lt;/h1&gt;" style="text;html=1;strokeColor=none;fillColor=none;spacing=5;spacingTop=-20;whiteSpace=wrap;overflow=hidden;rounded=0;container=0;" parent="1" vertex="1">
+          <mxGeometry x="97" y="192" width="665" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-23" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="160" y="815" width="10" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-24" value="TCP socket Close" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" parent="1" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="172" y="816" as="sourcePoint" />
+            <mxPoint x="172" y="865" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="246" y="816" />
+              <mxPoint x="246" y="864" />
+              <mxPoint x="230" y="865" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-25" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="160" y="581" width="10" height="178" as="geometry" />
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-26" value="OTA FLAG &quot;1&quot; check success" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" parent="1" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="172" y="582" as="sourcePoint" />
+            <mxPoint x="172" y="631" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="246" y="582" />
+              <mxPoint x="246" y="630" />
+              <mxPoint x="230" y="631" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-29" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="690" y="662" width="10" height="101" as="geometry" />
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-31" value="waiting&lt;br&gt;OTA resp_to sensor : 0x35" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" parent="1" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="170" y="658" as="sourcePoint" />
+            <mxPoint x="170" y="708" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="250" y="658" />
+              <mxPoint x="250" y="708" />
+              <mxPoint x="208" y="708" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ITkLqHYYQqf9oNT-wOq6-32" value="OTA Request to sensor: 0x35&amp;nbsp;" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1" parent="1" source="ITkLqHYYQqf9oNT-wOq6-29" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="540" y="728" as="sourcePoint" />
+            <mxPoint x="167" y="727" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-1" value="주차센서" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="2584" y="311" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-2" value="Network server&lt;br&gt;(Chirpstack V4)" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="2856" y="311" width="126" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-3" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="2584" y="1032" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="nYD8cedLCscBj_-F2Uhp-1" target="nYD8cedLCscBj_-F2Uhp-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-5" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="2859" y="1032" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="nYD8cedLCscBj_-F2Uhp-2" target="nYD8cedLCscBj_-F2Uhp-5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-7" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="2644" y="421" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-8" value="Send to server: 0x36 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;exitX=1;exitY=0;exitDx=0;exitDy=5;exitPerimeter=0;" parent="1" source="nYD8cedLCscBj_-F2Uhp-7" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="2664" y="421" as="sourcePoint" />
+            <mxPoint x="2914" y="431" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-10" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="2644" y="498" width="10" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-11" value="waiting....&lt;br&gt;data receive timing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" parent="1" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="2654" y="781" as="sourcePoint" />
+            <mxPoint x="2654" y="797" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2734" y="781" />
+              <mxPoint x="2734" y="797" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-12" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="2644" y="871" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-13" value="Sleep &amp;amp; sensing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" parent="1" source="nYD8cedLCscBj_-F2Uhp-12" target="nYD8cedLCscBj_-F2Uhp-12" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="2764" y="950.17" as="sourcePoint" />
+            <mxPoint x="2684" y="950.17" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2734" y="871" />
+              <mxPoint x="2734" y="958" />
+              <mxPoint x="2696" y="958" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-14" value="&lt;h1&gt;주차센서 LoRaWAN version 서버통신 시나리오modified:2025.01.07&lt;/h1&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;" style="text;html=1;strokeColor=none;fillColor=none;spacing=5;spacingTop=-20;whiteSpace=wrap;overflow=hidden;rounded=0;container=0;" parent="1" vertex="1">
+          <mxGeometry x="2580" y="149" width="555" height="71" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-15" value="Server" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="3127" y="311" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-16" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="3127" y="1032" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="nYD8cedLCscBj_-F2Uhp-15" target="nYD8cedLCscBj_-F2Uhp-16" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-18" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="3177" y="452" width="10" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-19" value="Send to server: 0x36 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;exitX=1.057;exitY=0.073;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" target="nYD8cedLCscBj_-F2Uhp-18" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="2924.5699999999997" y="438.00800000000015" as="sourcePoint" />
+            <mxPoint x="3274" y="446" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-20" value="Finish send to sensor: 0x40 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;entryX=1;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" parent="1" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="3177" y="737" as="sourcePoint" />
+            <mxPoint x="2924" y="747" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-21" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="2914" y="727" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-22" value="send dummy: 0x37 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;" parent="1" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="2655" y="759" as="sourcePoint" />
+            <mxPoint x="2915" y="759" as="targetPoint" />
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="2724" y="759" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-23" value="Finish send to sensor: 0x40 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;entryX=0.64;entryY=1.013;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="nYD8cedLCscBj_-F2Uhp-21" target="nYD8cedLCscBj_-F2Uhp-10" edge="1">
+          <mxGeometry x="-0.0022" width="60" relative="1" as="geometry">
+            <mxPoint x="2947" y="778" as="sourcePoint" />
+            <mxPoint x="2727" y="796" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-24" value="&lt;h1&gt;데이터전송 및 OTA 전송 했을 때&lt;/h1&gt;" style="text;html=1;strokeColor=none;fillColor=none;spacing=5;spacingTop=-20;whiteSpace=wrap;overflow=hidden;rounded=0;container=0;" parent="1" vertex="1">
+          <mxGeometry x="2584" y="249" width="555" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-25" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="2914" y="685" width="10" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-26" value="OTA send to server: 0x39 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;" parent="1" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="2655" y="687" as="sourcePoint" />
+            <mxPoint x="2915" y="687" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-27" value="waiting....&lt;br&gt;data receive timing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" parent="1" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="2654" y="710.5" as="sourcePoint" />
+            <mxPoint x="2654" y="726.5" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2734" y="710.5" />
+              <mxPoint x="2734" y="726.5" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-28" value="OTA send to sensor: 0x38 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;entryX=1;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" parent="1" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="3179" y="514" as="sourcePoint" />
+            <mxPoint x="2926" y="524" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-29" value="send dummy: 0x37 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;" parent="1" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="2654" y="500" as="sourcePoint" />
+            <mxPoint x="2914" y="500" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-30" value="waiting....&lt;br&gt;data receive timing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" parent="1" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="2654" y="523.5" as="sourcePoint" />
+            <mxPoint x="2654" y="539.5" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2734" y="523.5" />
+              <mxPoint x="2734" y="539.5" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-31" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="2914" y="558" width="10" height="59" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-33" value="send dummy: 0x37 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;" parent="1" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="2654" y="560" as="sourcePoint" />
+            <mxPoint x="2914" y="560" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-34" value="waiting....&lt;br&gt;data receive timing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" parent="1" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="2656" y="581" as="sourcePoint" />
+            <mxPoint x="2656" y="597" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2736" y="581" />
+              <mxPoint x="2736" y="597" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-35" value="OTA send to sensor: 0x38 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;" parent="1" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="2914" y="616" as="sourcePoint" />
+            <mxPoint x="2652" y="631" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-36" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="2914" y="429.5" width="10" height="96.5" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-37" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="3182" y="690" width="10" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-41" value="OTA send to server: 0x39 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;" parent="1" target="nYD8cedLCscBj_-F2Uhp-37" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="2924" y="700" as="sourcePoint" />
+            <mxPoint x="3179" y="703" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-44" value="주차센서" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="3367" y="311" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-45" value="Network server&lt;br&gt;(Chirpstack V4)" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="3639" y="311" width="126" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-46" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="3367" y="869" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="nYD8cedLCscBj_-F2Uhp-44" target="nYD8cedLCscBj_-F2Uhp-46" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-48" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="3642" y="869" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="nYD8cedLCscBj_-F2Uhp-45" target="nYD8cedLCscBj_-F2Uhp-48" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-50" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="3427" y="421" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-51" value="Send to server: 0x36 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;exitX=1;exitY=0;exitDx=0;exitDy=5;exitPerimeter=0;" parent="1" source="nYD8cedLCscBj_-F2Uhp-50" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="3447" y="421" as="sourcePoint" />
+            <mxPoint x="3697" y="431" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-52" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="3427" y="498" width="10" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-53" value="waiting....&lt;br&gt;data receive timing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" parent="1" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="3437" y="648" as="sourcePoint" />
+            <mxPoint x="3437" y="664" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3517" y="648" />
+              <mxPoint x="3517" y="664" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-55" value="Sleep &amp;amp; sensing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" parent="1" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="3441" y="738" as="sourcePoint" />
+            <mxPoint x="3441" y="824.9999999999998" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3521" y="738" />
+              <mxPoint x="3521" y="825" />
+              <mxPoint x="3483" y="825" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-56" value="Server" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="3910" y="311" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-57" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="3910" y="869" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-58" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="nYD8cedLCscBj_-F2Uhp-56" target="nYD8cedLCscBj_-F2Uhp-57" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-59" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="3960" y="452" width="10" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-60" value="Send to server: 0x36 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;exitX=1.057;exitY=0.073;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" target="nYD8cedLCscBj_-F2Uhp-59" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="3707.5699999999997" y="438.00800000000015" as="sourcePoint" />
+            <mxPoint x="4057" y="446" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-61" value="Finish send to sensor: 0x40 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;entryX=1;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" parent="1" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="3960" y="604" as="sourcePoint" />
+            <mxPoint x="3707" y="614" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-62" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="3697" y="594" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-63" value="send dummy: 0x37 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;" parent="1" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="3438" y="626" as="sourcePoint" />
+            <mxPoint x="3698" y="626" as="targetPoint" />
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="3507" y="626" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-64" value="Finish send to sensor: 0x40 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;entryX=0.64;entryY=1.013;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="nYD8cedLCscBj_-F2Uhp-62" edge="1">
+          <mxGeometry x="-0.0022" width="60" relative="1" as="geometry">
+            <mxPoint x="3730" y="645" as="sourcePoint" />
+            <mxPoint x="3433.4000000000005" y="699.29" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-65" value="&lt;h1 style=&quot;border-color: var(--border-color);&quot;&gt;데이터전송만 했을 때&lt;/h1&gt;" style="text;html=1;strokeColor=none;fillColor=none;spacing=5;spacingTop=-20;whiteSpace=wrap;overflow=hidden;rounded=0;container=0;" parent="1" vertex="1">
+          <mxGeometry x="3367" y="249" width="555" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-68" value="waiting....&lt;br&gt;data receive timing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" parent="1" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="3437" y="584.5" as="sourcePoint" />
+            <mxPoint x="3437" y="600.5" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3517" y="584.5" />
+              <mxPoint x="3517" y="600.5" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-70" value="send dummy: 0x37 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;" parent="1" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="3437" y="500" as="sourcePoint" />
+            <mxPoint x="3697" y="500" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-71" value="waiting....&lt;br&gt;data receive timing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" parent="1" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="3437" y="523.5" as="sourcePoint" />
+            <mxPoint x="3437" y="539.5" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="3517" y="523.5" />
+              <mxPoint x="3517" y="539.5" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-76" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="3697" y="429.5" width="10" height="156.5" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-77" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="1" vertex="1">
+          <mxGeometry x="3965" y="557" width="10" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="nYD8cedLCscBj_-F2Uhp-79" value="send dummy: 0x37 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;" parent="1" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="3437" y="564" as="sourcePoint" />
+            <mxPoint x="3697" y="564" as="targetPoint" />
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="3506" y="564" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u-6Ij46qKcNY4ZyG1d2i-1" value="OTA Response to sensor: 0x35&amp;nbsp;" style="html=1;verticalAlign=bottom;startArrow=classic;startFill=1;endArrow=oval;startSize=8;curved=0;rounded=0;entryX=1;entryY=1;entryDx=0;entryDy=-5;entryPerimeter=0;fontStyle=1;endFill=1;exitX=0;exitY=1;exitDx=0;exitDy=-5;exitPerimeter=0;" parent="1" source="ITkLqHYYQqf9oNT-wOq6-29" target="ITkLqHYYQqf9oNT-wOq6-25" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="692.5" y="741" as="sourcePoint" />
+            <mxPoint x="172.5" y="741" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IXq_pqcLrmKViGRwUCF3-1" value="" style="group" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="-768" y="1225" width="682" height="671" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;opacity=50;container=0;" parent="IXq_pqcLrmKViGRwUCF3-1" vertex="1">
+          <mxGeometry width="682" height="671" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-20" value="&lt;h1 style=&quot;border-color: var(--border-color);&quot;&gt;주차센서 NB-IoT version call flow (부팅, 이벤트별 전송)&lt;/h1&gt;&lt;h1 style=&quot;border-color: var(--border-color);&quot;&gt;modified:2024.07.05&lt;/h1&gt;" style="text;html=1;strokeColor=none;fillColor=none;spacing=5;spacingTop=-20;whiteSpace=wrap;overflow=hidden;rounded=0;container=0;" parent="IXq_pqcLrmKViGRwUCF3-1" vertex="1">
+          <mxGeometry x="9" y="6" width="653" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-3" value="단말" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="IXq_pqcLrmKViGRwUCF3-1" vertex="1">
+          <mxGeometry x="9" y="106" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-4" value="서버" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="IXq_pqcLrmKViGRwUCF3-1" vertex="1">
+          <mxGeometry x="549" y="106" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-5" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="IXq_pqcLrmKViGRwUCF3-1" vertex="1">
+          <mxGeometry x="9" y="576" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="IXq_pqcLrmKViGRwUCF3-1" source="EPV290a1EW17Ae5vcIEk-3" target="EPV290a1EW17Ae5vcIEk-5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-7" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="IXq_pqcLrmKViGRwUCF3-1" vertex="1">
+          <mxGeometry x="549" y="576" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="IXq_pqcLrmKViGRwUCF3-1" source="EPV290a1EW17Ae5vcIEk-4" target="EPV290a1EW17Ae5vcIEk-7" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-9" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="IXq_pqcLrmKViGRwUCF3-1" vertex="1">
+          <mxGeometry x="69" y="216" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-10" value="Send to server: 0x33 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;exitX=1;exitY=0;exitDx=0;exitDy=5;exitPerimeter=0;labelBackgroundColor=none;" parent="IXq_pqcLrmKViGRwUCF3-1" source="EPV290a1EW17Ae5vcIEk-9" target="EPV290a1EW17Ae5vcIEk-11" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="89" y="216" as="sourcePoint" />
+            <mxPoint x="149" y="216" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-11" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="IXq_pqcLrmKViGRwUCF3-1" vertex="1">
+          <mxGeometry x="599" y="226" width="10" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-12" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="IXq_pqcLrmKViGRwUCF3-1" vertex="1">
+          <mxGeometry x="69" y="286" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-13" value="waiting(40초 x 재전송 2회)&lt;br&gt;resp_to sensor : 0x034" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;labelBackgroundColor=none;" parent="IXq_pqcLrmKViGRwUCF3-1" source="EPV290a1EW17Ae5vcIEk-12" target="EPV290a1EW17Ae5vcIEk-12" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="189" y="365.1700000000001" as="sourcePoint" />
+            <mxPoint x="109" y="365.1700000000001" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="159" y="286" />
+              <mxPoint x="159" y="361" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-15" value="Resp to sensor: 0x34(성공 OR 실패)&amp;nbsp;" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;exitPerimeter=0;entryX=1;entryY=1;entryDx=0;entryDy=-5;entryPerimeter=0;fontStyle=1;labelBackgroundColor=none;" parent="IXq_pqcLrmKViGRwUCF3-1" source="EPV290a1EW17Ae5vcIEk-11" target="EPV290a1EW17Ae5vcIEk-12" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="449" y="356" as="sourcePoint" />
+            <mxPoint x="509" y="356" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-18" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="IXq_pqcLrmKViGRwUCF3-1" vertex="1">
+          <mxGeometry x="69" y="457" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-19" value="Sleep &amp;amp; sensing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;labelBackgroundColor=none;" parent="IXq_pqcLrmKViGRwUCF3-1" source="EPV290a1EW17Ae5vcIEk-18" target="EPV290a1EW17Ae5vcIEk-18" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="189" y="536.1700000000001" as="sourcePoint" />
+            <mxPoint x="109" y="536.1700000000001" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="159" y="457" />
+              <mxPoint x="159" y="544" />
+              <mxPoint x="121" y="544" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-21" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="IXq_pqcLrmKViGRwUCF3-1" vertex="1">
+          <mxGeometry x="69" y="394" width="10" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-22" value="UDP socket Close" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;labelBackgroundColor=none;" parent="IXq_pqcLrmKViGRwUCF3-1" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="81" y="395" as="sourcePoint" />
+            <mxPoint x="81" y="444" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="155" y="395" />
+              <mxPoint x="155" y="443" />
+              <mxPoint x="139" y="444" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-50" value="최대 120초" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontColor=#3333FF;fontStyle=1" parent="IXq_pqcLrmKViGRwUCF3-1" vertex="1">
+          <mxGeometry x="35" y="218" width="31" height="158" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-51" value="1초&lt;br&gt;이내" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontColor=#3333FF;fontStyle=1" parent="IXq_pqcLrmKViGRwUCF3-1" vertex="1">
+          <mxGeometry x="35" y="381" width="31" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="IXq_pqcLrmKViGRwUCF3-2" value="" style="group" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="85" y="1230" width="728" height="929" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-23" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;opacity=50;container=0;" parent="IXq_pqcLrmKViGRwUCF3-2" vertex="1">
+          <mxGeometry width="728" height="929" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-24" value="단말" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="IXq_pqcLrmKViGRwUCF3-2" vertex="1">
+          <mxGeometry x="57" y="99" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-25" value="서버" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="IXq_pqcLrmKViGRwUCF3-2" vertex="1">
+          <mxGeometry x="597" y="99" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-26" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="IXq_pqcLrmKViGRwUCF3-2" vertex="1">
+          <mxGeometry x="57" y="762" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="IXq_pqcLrmKViGRwUCF3-2" source="EPV290a1EW17Ae5vcIEk-24" target="EPV290a1EW17Ae5vcIEk-26" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-28" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="IXq_pqcLrmKViGRwUCF3-2" vertex="1">
+          <mxGeometry x="597" y="762" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="IXq_pqcLrmKViGRwUCF3-2" source="EPV290a1EW17Ae5vcIEk-25" target="EPV290a1EW17Ae5vcIEk-28" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-30" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="IXq_pqcLrmKViGRwUCF3-2" vertex="1">
+          <mxGeometry x="117" y="209" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-31" value="Send to server: 0x33 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;exitX=1;exitY=0;exitDx=0;exitDy=5;exitPerimeter=0;labelBackgroundColor=none;" parent="IXq_pqcLrmKViGRwUCF3-2" source="EPV290a1EW17Ae5vcIEk-30" target="EPV290a1EW17Ae5vcIEk-32" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="137" y="209" as="sourcePoint" />
+            <mxPoint x="197" y="209" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-32" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="IXq_pqcLrmKViGRwUCF3-2" vertex="1">
+          <mxGeometry x="647" y="219" width="10" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-33" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="IXq_pqcLrmKViGRwUCF3-2" vertex="1">
+          <mxGeometry x="117" y="279" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-34" value="waiting(재전송 40초 x 2회)&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;resp_to sensor : 0x034" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;labelBackgroundColor=none;" parent="IXq_pqcLrmKViGRwUCF3-2" source="EPV290a1EW17Ae5vcIEk-33" target="EPV290a1EW17Ae5vcIEk-33" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="237" y="358.1700000000001" as="sourcePoint" />
+            <mxPoint x="157" y="358.1700000000001" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="207" y="279" />
+              <mxPoint x="207" y="354" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-36" value="Resp to sensor: 0x34 &amp;amp; OTA send Flag set" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;exitPerimeter=0;entryX=1;entryY=1;entryDx=0;entryDy=-5;entryPerimeter=0;fontStyle=1;labelBackgroundColor=none;" parent="IXq_pqcLrmKViGRwUCF3-2" source="EPV290a1EW17Ae5vcIEk-32" target="EPV290a1EW17Ae5vcIEk-33" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="497" y="349" as="sourcePoint" />
+            <mxPoint x="557" y="349" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-39" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="IXq_pqcLrmKViGRwUCF3-2" vertex="1">
+          <mxGeometry x="117" y="654" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-40" value="Sleep &amp;amp; sensing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;labelBackgroundColor=none;" parent="IXq_pqcLrmKViGRwUCF3-2" source="EPV290a1EW17Ae5vcIEk-39" target="EPV290a1EW17Ae5vcIEk-39" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="237" y="733.1700000000001" as="sourcePoint" />
+            <mxPoint x="157" y="733.1700000000001" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="207" y="654" />
+              <mxPoint x="207" y="741" />
+              <mxPoint x="169" y="741" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-41" value="&lt;h1 style=&quot;border-color: var(--border-color);&quot;&gt;주차센서 NB-IoT version call flow (OTA)&lt;/h1&gt;&lt;h1 style=&quot;border-color: var(--border-color);&quot;&gt;modified:2024.07.05&lt;/h1&gt;" style="text;html=1;strokeColor=none;fillColor=none;spacing=5;spacingTop=-20;whiteSpace=wrap;overflow=hidden;rounded=0;container=0;" parent="IXq_pqcLrmKViGRwUCF3-2" vertex="1">
+          <mxGeometry x="26" y="1" width="665" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-42" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="IXq_pqcLrmKViGRwUCF3-2" vertex="1">
+          <mxGeometry x="117" y="587" width="10" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-43" value="UDP socket Close" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;labelBackgroundColor=none;" parent="IXq_pqcLrmKViGRwUCF3-2" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="129" y="588" as="sourcePoint" />
+            <mxPoint x="129" y="637" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="203" y="588" />
+              <mxPoint x="203" y="636" />
+              <mxPoint x="187" y="637" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-44" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="IXq_pqcLrmKViGRwUCF3-2" vertex="1">
+          <mxGeometry x="117" y="390" width="10" height="178" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-45" value="OTA FLAG &quot;1&quot; check success" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;labelBackgroundColor=none;" parent="IXq_pqcLrmKViGRwUCF3-2" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="129" y="391" as="sourcePoint" />
+            <mxPoint x="129" y="440" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="203" y="391" />
+              <mxPoint x="203" y="439" />
+              <mxPoint x="187" y="440" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-46" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="IXq_pqcLrmKViGRwUCF3-2" vertex="1">
+          <mxGeometry x="647" y="471" width="10" height="101" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-47" value="waiting(40초)&lt;br&gt;OTA resp_to sensor : 0x35" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;labelBackgroundColor=none;" parent="IXq_pqcLrmKViGRwUCF3-2" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="127" y="467" as="sourcePoint" />
+            <mxPoint x="127" y="517" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="207" y="467" />
+              <mxPoint x="207" y="517" />
+              <mxPoint x="165" y="517" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-48" value="OTA Request to sensor: 0x35&amp;nbsp;" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;labelBackgroundColor=none;" parent="IXq_pqcLrmKViGRwUCF3-2" source="EPV290a1EW17Ae5vcIEk-46" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="497" y="537" as="sourcePoint" />
+            <mxPoint x="124" y="536" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-49" value="OTA Response to sensor: 0x35&amp;nbsp;" style="html=1;verticalAlign=bottom;startArrow=classic;startFill=1;endArrow=oval;startSize=8;curved=0;rounded=0;entryX=1;entryY=1;entryDx=0;entryDy=-5;entryPerimeter=0;fontStyle=1;endFill=1;exitX=0;exitY=1;exitDx=0;exitDy=-5;exitPerimeter=0;labelBackgroundColor=none;" parent="IXq_pqcLrmKViGRwUCF3-2" source="EPV290a1EW17Ae5vcIEk-46" target="EPV290a1EW17Ae5vcIEk-44" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="649.5" y="550" as="sourcePoint" />
+            <mxPoint x="129.5" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-52" value="최대 120초" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontColor=#3333FF;fontStyle=1" parent="IXq_pqcLrmKViGRwUCF3-2" vertex="1">
+          <mxGeometry x="84" y="210" width="31" height="158" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-53" value="1초&lt;br&gt;이내" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontColor=#3333FF;fontStyle=1" parent="IXq_pqcLrmKViGRwUCF3-2" vertex="1">
+          <mxGeometry x="83" y="570" width="31" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-54" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;최대 40초&lt;br&gt;기다리며&lt;br&gt;OTA는&lt;br&gt;1번만 받음&lt;/font&gt;" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontColor=#3333FF;fontStyle=1;size=0.5;" parent="IXq_pqcLrmKViGRwUCF3-2" vertex="1">
+          <mxGeometry x="59" y="391" width="56" height="177" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-1" value="" style="group" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="886" y="1184" width="728" height="1139" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-117" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;opacity=50;container=0;" parent="dK80skNo0JYk7sfhFpu2-1" vertex="1">
+          <mxGeometry width="728" height="1139" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-56" value="단말" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="dK80skNo0JYk7sfhFpu2-1" vertex="1">
+          <mxGeometry x="57" y="99" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-57" value="서버" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="dK80skNo0JYk7sfhFpu2-1" vertex="1">
+          <mxGeometry x="597" y="99" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-58" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="dK80skNo0JYk7sfhFpu2-1" vertex="1">
+          <mxGeometry x="57" y="1036" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-59" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="dK80skNo0JYk7sfhFpu2-1" source="EPV290a1EW17Ae5vcIEk-56" target="EPV290a1EW17Ae5vcIEk-58" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-60" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="dK80skNo0JYk7sfhFpu2-1" vertex="1">
+          <mxGeometry x="597" y="1036" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-61" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="dK80skNo0JYk7sfhFpu2-1" source="EPV290a1EW17Ae5vcIEk-57" target="EPV290a1EW17Ae5vcIEk-60" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-62" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="dK80skNo0JYk7sfhFpu2-1" vertex="1">
+          <mxGeometry x="117" y="209" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-63" value="Send to server: 0x33 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;exitX=1;exitY=0;exitDx=0;exitDy=5;exitPerimeter=0;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-1" source="EPV290a1EW17Ae5vcIEk-62" target="EPV290a1EW17Ae5vcIEk-64" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="137" y="209" as="sourcePoint" />
+            <mxPoint x="197" y="209" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-64" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="dK80skNo0JYk7sfhFpu2-1" vertex="1">
+          <mxGeometry x="647" y="219" width="10" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-65" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="dK80skNo0JYk7sfhFpu2-1" vertex="1">
+          <mxGeometry x="117" y="279" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-66" value="waiting(재전송 40초 x 2회)&lt;br style=&quot;border-color: var(--border-color);&quot;&gt;resp_to sensor : 0x034" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-1" source="EPV290a1EW17Ae5vcIEk-65" target="EPV290a1EW17Ae5vcIEk-65" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="237" y="358.1700000000001" as="sourcePoint" />
+            <mxPoint x="157" y="358.1700000000001" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="207" y="279" />
+              <mxPoint x="207" y="354" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-67" value="Resp to sensor: 0x34 &amp;amp; OTA send Flag set" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;exitPerimeter=0;entryX=1;entryY=1;entryDx=0;entryDy=-5;entryPerimeter=0;fontStyle=1;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-1" source="EPV290a1EW17Ae5vcIEk-64" target="EPV290a1EW17Ae5vcIEk-65" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="497" y="349" as="sourcePoint" />
+            <mxPoint x="557" y="349" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-68" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="dK80skNo0JYk7sfhFpu2-1" vertex="1">
+          <mxGeometry x="117" y="929" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-69" value="Sleep &amp;amp; sensing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-1" source="EPV290a1EW17Ae5vcIEk-68" target="EPV290a1EW17Ae5vcIEk-68" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="237" y="1008.1700000000001" as="sourcePoint" />
+            <mxPoint x="157" y="1008.1700000000001" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="207" y="929" />
+              <mxPoint x="207" y="1016" />
+              <mxPoint x="169" y="1016" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-70" value="&lt;h1 style=&quot;border-color: var(--border-color);&quot;&gt;주차센서 NB-IoT version call flow (FOTA)&lt;/h1&gt;&lt;h1 style=&quot;border-color: var(--border-color);&quot;&gt;modified:2024.07.05&lt;/h1&gt;" style="text;html=1;strokeColor=none;fillColor=none;spacing=5;spacingTop=-20;whiteSpace=wrap;overflow=hidden;rounded=0;container=0;" parent="dK80skNo0JYk7sfhFpu2-1" vertex="1">
+          <mxGeometry x="26" y="1" width="665" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-71" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="dK80skNo0JYk7sfhFpu2-1" vertex="1">
+          <mxGeometry x="117" y="862" width="10" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-72" value="UDP socket Close" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-1" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="129" y="863" as="sourcePoint" />
+            <mxPoint x="129" y="912" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="203" y="863" />
+              <mxPoint x="203" y="911" />
+              <mxPoint x="187" y="912" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-73" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="dK80skNo0JYk7sfhFpu2-1" vertex="1">
+          <mxGeometry x="117" y="390" width="10" height="178" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-74" value="OTA FLAG &quot;1&quot; check success" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-1" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="129" y="391" as="sourcePoint" />
+            <mxPoint x="129" y="440" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="203" y="391" />
+              <mxPoint x="203" y="439" />
+              <mxPoint x="187" y="440" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-75" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="dK80skNo0JYk7sfhFpu2-1" vertex="1">
+          <mxGeometry x="647" y="471" width="10" height="101" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-76" value="waiting(40초)&lt;br&gt;OTA resp_to sensor : 0x35" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-1" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="127" y="467" as="sourcePoint" />
+            <mxPoint x="127" y="517" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="207" y="467" />
+              <mxPoint x="207" y="517" />
+              <mxPoint x="165" y="517" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-77" value="Firmware update 시작 OTA 전달" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-1" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="644" y="527" as="sourcePoint" />
+            <mxPoint x="129" y="535" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-78" value="&quot;OK&quot; 응답 전송" style="html=1;verticalAlign=bottom;startArrow=classic;startFill=1;endArrow=oval;startSize=8;curved=0;rounded=0;fontStyle=1;endFill=1;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-1" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="645" y="560" as="sourcePoint" />
+            <mxPoint x="132" y="556" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-79" value="최대 120초" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontColor=#3333FF;fontStyle=1" parent="dK80skNo0JYk7sfhFpu2-1" vertex="1">
+          <mxGeometry x="84" y="210" width="31" height="158" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-80" value="1초&lt;br&gt;이내" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontColor=#3333FF;fontStyle=1" parent="dK80skNo0JYk7sfhFpu2-1" vertex="1">
+          <mxGeometry x="83" y="845" width="31" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-81" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;최대 40초&lt;br&gt;기다리며&lt;br&gt;OTA는&lt;br&gt;1번만 받음&lt;/font&gt;" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontColor=#3333FF;fontStyle=1;size=0.5;" parent="dK80skNo0JYk7sfhFpu2-1" vertex="1">
+          <mxGeometry x="59" y="391" width="56" height="177" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-114" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="dK80skNo0JYk7sfhFpu2-1" vertex="1">
+          <mxGeometry x="647" y="589" width="10" height="255" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-116" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="dK80skNo0JYk7sfhFpu2-1" vertex="1">
+          <mxGeometry x="117" y="585" width="10" height="257" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-118" value="Request&amp;nbsp; packet" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-1" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="642" y="613" as="sourcePoint" />
+            <mxPoint x="127" y="621" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-119" value="Response packet" style="html=1;verticalAlign=bottom;startArrow=classic;startFill=1;endArrow=oval;startSize=8;curved=0;rounded=0;fontStyle=1;endFill=1;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-1" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="646" y="651" as="sourcePoint" />
+            <mxPoint x="133" y="647" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-122" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;" parent="dK80skNo0JYk7sfhFpu2-1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="383" y="659" as="sourcePoint" />
+            <mxPoint x="383" y="684.5" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="383" y="703.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-124" value="Request end packet" style="html=1;verticalAlign=bottom;startArrow=classic;startFill=1;endArrow=oval;startSize=8;curved=0;rounded=0;fontStyle=1;endFill=1;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-1" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="646" y="801.5" as="sourcePoint" />
+            <mxPoint x="133" y="797.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-125" value="Request&amp;nbsp; packet" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-1" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="641" y="716" as="sourcePoint" />
+            <mxPoint x="126" y="724" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-126" value="Response packet" style="html=1;verticalAlign=bottom;startArrow=classic;startFill=1;endArrow=oval;startSize=8;curved=0;rounded=0;fontStyle=1;endFill=1;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-1" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="645" y="754" as="sourcePoint" />
+            <mxPoint x="132" y="750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-127" value="Response end packet" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-1" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="642" y="827" as="sourcePoint" />
+            <mxPoint x="127" y="835" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-130" value="" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontColor=#3333FF;fontStyle=1" parent="dK80skNo0JYk7sfhFpu2-1" vertex="1">
+          <mxGeometry x="84" y="585" width="31" height="256" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-131" value="&lt;span style=&quot;color: rgb(51, 51, 255); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 700; letter-spacing: normal; orphans: 2; text-align: right; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(251, 251, 251); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Binary크기가 200kb 기준 &lt;br&gt;40분 소요&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;" parent="dK80skNo0JYk7sfhFpu2-1" vertex="1">
+          <mxGeometry x="4" y="681" width="83" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-3" value="" style="group" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="-822" y="2367" width="786" height="834" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;opacity=50;container=0;" parent="dK80skNo0JYk7sfhFpu2-3" vertex="1">
+          <mxGeometry width="786" height="834" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-153" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="dK80skNo0JYk7sfhFpu2-3" vertex="1">
+          <mxGeometry x="669" y="318" width="10" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-133" value="&lt;h1 style=&quot;border-color: var(--border-color);&quot;&gt;부팅 동작 시나리오(Attach)&lt;/h1&gt;" style="text;html=1;strokeColor=none;fillColor=none;spacing=5;spacingTop=-20;whiteSpace=wrap;overflow=hidden;rounded=0;container=0;" parent="dK80skNo0JYk7sfhFpu2-3" vertex="1">
+          <mxGeometry x="79" y="18" width="653" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-134" value="디바이스" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="dK80skNo0JYk7sfhFpu2-3" vertex="1">
+          <mxGeometry x="79" y="118" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-135" value="모듈" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="dK80skNo0JYk7sfhFpu2-3" vertex="1">
+          <mxGeometry x="619" y="118" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-136" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="dK80skNo0JYk7sfhFpu2-3" vertex="1">
+          <mxGeometry x="79" y="696" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-137" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="dK80skNo0JYk7sfhFpu2-3" source="EPV290a1EW17Ae5vcIEk-134" target="EPV290a1EW17Ae5vcIEk-136" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-138" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="dK80skNo0JYk7sfhFpu2-3" vertex="1">
+          <mxGeometry x="619" y="696" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-139" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="dK80skNo0JYk7sfhFpu2-3" source="EPV290a1EW17Ae5vcIEk-135" target="EPV290a1EW17Ae5vcIEk-138" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-140" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="dK80skNo0JYk7sfhFpu2-3" vertex="1">
+          <mxGeometry x="139" y="228" width="10" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-141" value="HW Reset(최초 부팅 시작시)&amp;nbsp;" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;exitX=1;exitY=0;exitDx=0;exitDy=5;exitPerimeter=0;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-3" source="EPV290a1EW17Ae5vcIEk-140" target="EPV290a1EW17Ae5vcIEk-142" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="159" y="228" as="sourcePoint" />
+            <mxPoint x="219" y="228" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-142" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="dK80skNo0JYk7sfhFpu2-3" vertex="1">
+          <mxGeometry x="669" y="238" width="10" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-143" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="dK80skNo0JYk7sfhFpu2-3" vertex="1">
+          <mxGeometry x="139" y="319" width="10" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-145" value="망 상태 정보 Return" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;labelBackgroundColor=none;entryX=1.1;entryY=0.344;entryDx=0;entryDy=0;entryPerimeter=0;" parent="dK80skNo0JYk7sfhFpu2-3" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="669" y="349.9279999999999" as="sourcePoint" />
+            <mxPoint x="150" y="349.9279999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-150" value="" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontColor=#3333FF;fontStyle=1" parent="dK80skNo0JYk7sfhFpu2-3" vertex="1">
+          <mxGeometry x="121" y="314" width="15" height="53" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-152" value="망 상태 확인(AT+CEREG?)" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;labelBackgroundColor=none;entryX=0;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" parent="dK80skNo0JYk7sfhFpu2-3" target="EPV290a1EW17Ae5vcIEk-153" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="153" y="322" as="sourcePoint" />
+            <mxPoint x="669" y="310" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-159" value="SW Reset(AT+NRB)" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-3" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="151" y="399" as="sourcePoint" />
+            <mxPoint x="667" y="397" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-160" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;" parent="dK80skNo0JYk7sfhFpu2-3" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="405.3" y="434" as="sourcePoint" />
+            <mxPoint x="405.3" y="405" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-161" value="&lt;div style=&quot;text-align: right;&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&lt;font color=&quot;#3333ff&quot;&gt;&lt;b&gt;망상태 정상 Retrun이 없을 경우 SW Reset 3회, HW Reset 1회 진행&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" parent="dK80skNo0JYk7sfhFpu2-3" vertex="1">
+          <mxGeometry x="224" y="779" width="374" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-165" value="&lt;span style=&quot;color: rgb(51, 51, 255); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 700; letter-spacing: normal; orphans: 2; text-align: right; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(251, 251, 251); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;망 상태확인은 최대 2초정도 소요되고, 요청횟수 최대 25번 이기에 50~60초 정도 걸림&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;" parent="dK80skNo0JYk7sfhFpu2-3" vertex="1">
+          <mxGeometry x="177.99857142857127" y="352.9985714285717" width="478" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-166" value="&lt;div style=&quot;text-align: right;&quot;&gt;&lt;font color=&quot;#3333ff&quot;&gt;&lt;b&gt;60s&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" parent="dK80skNo0JYk7sfhFpu2-3" vertex="1">
+          <mxGeometry x="100" y="326" width="24" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-175" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="dK80skNo0JYk7sfhFpu2-3" vertex="1">
+          <mxGeometry x="139" y="509" width="10" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-176" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="dK80skNo0JYk7sfhFpu2-3" vertex="1">
+          <mxGeometry x="669" y="504" width="10" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-177" value="HW Reset" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;exitX=1;exitY=0;exitDx=0;exitDy=5;exitPerimeter=0;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-3" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="151" y="452" as="sourcePoint" />
+            <mxPoint x="668" y="449" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-179" value="&lt;div style=&quot;text-align: right;&quot;&gt;&lt;font color=&quot;#3333ff&quot;&gt;&lt;b&gt;단말이 최초 부팅 이외에는 하지 않으며, PSM이 켜져 있어서 모듈 전원을 안끔&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" parent="dK80skNo0JYk7sfhFpu2-3" vertex="1">
+          <mxGeometry x="180.99857142857127" y="238.99857142857172" width="478" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-180" value="&lt;div style=&quot;text-align: right;&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&lt;font color=&quot;#3333ff&quot;&gt;&lt;b&gt;망상태 정상 Return이 없을 경우 SW Reset 3회, HW Reset 1회 진행&lt;/b&gt;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" parent="dK80skNo0JYk7sfhFpu2-3" vertex="1">
+          <mxGeometry x="218.5" y="460" width="374" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-181" value="" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontColor=#3333FF;fontStyle=1" parent="dK80skNo0JYk7sfhFpu2-3" vertex="1">
+          <mxGeometry x="85" y="314" width="19" height="139" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-182" value="&lt;div style=&quot;text-align: right;&quot;&gt;&lt;font color=&quot;#3333ff&quot;&gt;&lt;b&gt;SW Reset 3회&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" parent="dK80skNo0JYk7sfhFpu2-3" vertex="1">
+          <mxGeometry x="3" y="371" width="82" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-183" value="망 상태 정보 Return" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-3" source="EPV290a1EW17Ae5vcIEk-176" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="668" y="533.9279999999999" as="sourcePoint" />
+            <mxPoint x="150" y="541" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-184" value="망 상태 확인(AT+CEREG?)" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;labelBackgroundColor=none;entryX=0;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" parent="dK80skNo0JYk7sfhFpu2-3" source="EPV290a1EW17Ae5vcIEk-175" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="152" y="506" as="sourcePoint" />
+            <mxPoint x="668" y="507" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-185" value="" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontColor=#3333FF;fontStyle=1" parent="dK80skNo0JYk7sfhFpu2-3" vertex="1">
+          <mxGeometry x="120.5" y="509" width="15" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="EPV290a1EW17Ae5vcIEk-186" value="&lt;div style=&quot;text-align: right;&quot;&gt;&lt;font color=&quot;#3333ff&quot;&gt;&lt;b&gt;60s&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" parent="dK80skNo0JYk7sfhFpu2-3" vertex="1">
+          <mxGeometry x="96" y="513" width="24" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-4" value="" style="group" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="208" y="2514" width="682" height="1169" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-51" value="" style="group" parent="dK80skNo0JYk7sfhFpu2-4" vertex="1" connectable="0">
+          <mxGeometry width="682" height="968" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-5" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;opacity=50;container=0;" parent="dK80skNo0JYk7sfhFpu2-51" vertex="1">
+          <mxGeometry width="682" height="968" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-6" value="&lt;h1 style=&quot;border-color: var(--border-color);&quot;&gt;주차센서 NB-IoT version call flow (UDP - UL 예외처리)&lt;/h1&gt;&lt;h1 style=&quot;border-color: var(--border-color);&quot;&gt;modified:2024.07.05&lt;/h1&gt;" style="text;html=1;strokeColor=none;fillColor=none;spacing=5;spacingTop=-20;whiteSpace=wrap;overflow=hidden;rounded=0;container=0;" parent="dK80skNo0JYk7sfhFpu2-51" vertex="1">
+          <mxGeometry x="9" y="6" width="653" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-7" value="단말" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="dK80skNo0JYk7sfhFpu2-51" vertex="1">
+          <mxGeometry x="9" y="106" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-8" value="서버" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="dK80skNo0JYk7sfhFpu2-51" vertex="1">
+          <mxGeometry x="549" y="106" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-9" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="dK80skNo0JYk7sfhFpu2-51" vertex="1">
+          <mxGeometry x="9" y="879" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="dK80skNo0JYk7sfhFpu2-51" source="dK80skNo0JYk7sfhFpu2-7" target="dK80skNo0JYk7sfhFpu2-9" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-11" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="dK80skNo0JYk7sfhFpu2-51" vertex="1">
+          <mxGeometry x="549" y="879" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="dK80skNo0JYk7sfhFpu2-51" source="dK80skNo0JYk7sfhFpu2-8" target="dK80skNo0JYk7sfhFpu2-11" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-13" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="dK80skNo0JYk7sfhFpu2-51" vertex="1">
+          <mxGeometry x="69" y="216" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-14" value="Send to server: 0x33 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;exitX=1;exitY=0;exitDx=0;exitDy=5;exitPerimeter=0;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-51" source="dK80skNo0JYk7sfhFpu2-13" target="dK80skNo0JYk7sfhFpu2-15" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="89" y="216" as="sourcePoint" />
+            <mxPoint x="149" y="216" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-15" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="dK80skNo0JYk7sfhFpu2-51" vertex="1">
+          <mxGeometry x="599" y="226" width="10" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-16" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="dK80skNo0JYk7sfhFpu2-51" vertex="1">
+          <mxGeometry x="69" y="286" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-17" value="waiting(40초 x 재전송 2회)&lt;br&gt;resp_to sensor : 0x034" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-51" source="dK80skNo0JYk7sfhFpu2-16" target="dK80skNo0JYk7sfhFpu2-16" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="189" y="365.1700000000001" as="sourcePoint" />
+            <mxPoint x="109" y="365.1700000000001" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="159" y="286" />
+              <mxPoint x="159" y="361" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-18" value="Resp to sensor: 0x34(성공 OR 실패)&amp;nbsp;" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;exitPerimeter=0;entryX=1;entryY=1;entryDx=0;entryDy=-5;entryPerimeter=0;fontStyle=1;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-51" source="dK80skNo0JYk7sfhFpu2-15" target="dK80skNo0JYk7sfhFpu2-16" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="449" y="356" as="sourcePoint" />
+            <mxPoint x="509" y="356" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-21" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="dK80skNo0JYk7sfhFpu2-51" vertex="1">
+          <mxGeometry x="69" y="394" width="10" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-22" value="UDP socket Close" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-51" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="81" y="395" as="sourcePoint" />
+            <mxPoint x="81" y="444" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="155" y="395" />
+              <mxPoint x="155" y="443" />
+              <mxPoint x="139" y="444" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-23" value="최대 120초" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontColor=#3333FF;fontStyle=1" parent="dK80skNo0JYk7sfhFpu2-51" vertex="1">
+          <mxGeometry x="35" y="218" width="31" height="158" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-24" value="1초&lt;br&gt;이내" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontColor=#3333FF;fontStyle=1" parent="dK80skNo0JYk7sfhFpu2-51" vertex="1">
+          <mxGeometry x="35" y="381" width="31" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-37" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="dK80skNo0JYk7sfhFpu2-51" vertex="1">
+          <mxGeometry x="69" y="505" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-38" value="Send to server: 0x33 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;exitX=1;exitY=0;exitDx=0;exitDy=5;exitPerimeter=0;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-51" source="dK80skNo0JYk7sfhFpu2-37" target="dK80skNo0JYk7sfhFpu2-39" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="89" y="505" as="sourcePoint" />
+            <mxPoint x="149" y="505" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-39" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="dK80skNo0JYk7sfhFpu2-51" vertex="1">
+          <mxGeometry x="599" y="515" width="10" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-40" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="dK80skNo0JYk7sfhFpu2-51" vertex="1">
+          <mxGeometry x="69" y="575" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-41" value="waiting(40초 x 재전송 2회)&lt;br&gt;resp_to sensor : 0x034" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-51" source="dK80skNo0JYk7sfhFpu2-40" target="dK80skNo0JYk7sfhFpu2-40" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="189" y="654.1700000000001" as="sourcePoint" />
+            <mxPoint x="109" y="654.1700000000001" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="159" y="575" />
+              <mxPoint x="159" y="650" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-42" value="Resp to sensor: 0x34(성공 OR 실패)&amp;nbsp;" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;exitPerimeter=0;entryX=1;entryY=1;entryDx=0;entryDy=-5;entryPerimeter=0;fontStyle=1;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-51" source="dK80skNo0JYk7sfhFpu2-39" target="dK80skNo0JYk7sfhFpu2-40" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="449" y="645" as="sourcePoint" />
+            <mxPoint x="509" y="645" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-43" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="dK80skNo0JYk7sfhFpu2-51" vertex="1">
+          <mxGeometry x="69" y="746" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-44" value="Sleep &amp;amp; sensing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-51" source="dK80skNo0JYk7sfhFpu2-43" target="dK80skNo0JYk7sfhFpu2-43" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="189" y="825.1700000000001" as="sourcePoint" />
+            <mxPoint x="109" y="825.1700000000001" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="159" y="746" />
+              <mxPoint x="159" y="833" />
+              <mxPoint x="121" y="833" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-45" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="dK80skNo0JYk7sfhFpu2-51" vertex="1">
+          <mxGeometry x="69" y="683" width="10" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-46" value="UDP socket Close" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;labelBackgroundColor=none;" parent="dK80skNo0JYk7sfhFpu2-51" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="81" y="684" as="sourcePoint" />
+            <mxPoint x="81" y="733" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="155" y="684" />
+              <mxPoint x="155" y="732" />
+              <mxPoint x="139" y="733" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-47" value="최대 120초" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontColor=#3333FF;fontStyle=1" parent="dK80skNo0JYk7sfhFpu2-51" vertex="1">
+          <mxGeometry x="35" y="507" width="31" height="158" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-48" value="1초&lt;br&gt;이내" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontColor=#3333FF;fontStyle=1" parent="dK80skNo0JYk7sfhFpu2-51" vertex="1">
+          <mxGeometry x="35" y="670" width="31" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-49" value="&lt;div style=&quot;text-align: right;&quot;&gt;&lt;font color=&quot;#3333ff&quot;&gt;&lt;b&gt;데이터전송 3회 실패 후, 다시 1회 재전송 시작&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" parent="dK80skNo0JYk7sfhFpu2-51" vertex="1">
+          <mxGeometry x="198" y="446" width="374" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="dK80skNo0JYk7sfhFpu2-50" value="&lt;div style=&quot;text-align: right;&quot;&gt;&lt;font color=&quot;#3333ff&quot;&gt;&lt;b&gt;1회 재전송 실패 후,&amp;nbsp; Sleep모드에 진입&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;" parent="dK80skNo0JYk7sfhFpu2-51" vertex="1">
+          <mxGeometry x="206" y="833" width="374" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-40" value="" style="group" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="1094" y="2581" width="839" height="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-1" value="" style="group" parent="fbqww8w87ya7qUQEzojf-40" vertex="1" connectable="0">
+          <mxGeometry x="157" width="682" height="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;opacity=50;container=0;" parent="fbqww8w87ya7qUQEzojf-1" vertex="1">
+          <mxGeometry x="-192" width="874" height="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-3" value="&lt;h1 style=&quot;border-color: var(--border-color); font-size: 24px;&quot;&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;주차센서 NB-IoT version call flow (24 or 48시간 이벤트 데이터 전송)&lt;/font&gt;&lt;/h1&gt;" style="text;html=1;strokeColor=none;fillColor=none;spacing=5;spacingTop=-20;whiteSpace=wrap;overflow=hidden;rounded=0;container=0;fontSize=24;" parent="fbqww8w87ya7qUQEzojf-1" vertex="1">
+          <mxGeometry x="-140" y="13" width="790" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-4" value="단말" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="fbqww8w87ya7qUQEzojf-1" vertex="1">
+          <mxGeometry x="9" y="106" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-5" value="서버" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" parent="fbqww8w87ya7qUQEzojf-1" vertex="1">
+          <mxGeometry x="549" y="106" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-6" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="fbqww8w87ya7qUQEzojf-1" vertex="1">
+          <mxGeometry x="9" y="1004" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="fbqww8w87ya7qUQEzojf-1" source="fbqww8w87ya7qUQEzojf-4" target="fbqww8w87ya7qUQEzojf-6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-8" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" parent="fbqww8w87ya7qUQEzojf-1" vertex="1">
+          <mxGeometry x="549" y="1004" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="fbqww8w87ya7qUQEzojf-1" source="fbqww8w87ya7qUQEzojf-5" target="fbqww8w87ya7qUQEzojf-8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-10" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="fbqww8w87ya7qUQEzojf-1" vertex="1">
+          <mxGeometry x="69" y="216" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-11" value="Send to server: 0x33 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;exitX=1;exitY=0;exitDx=0;exitDy=5;exitPerimeter=0;labelBackgroundColor=none;" parent="fbqww8w87ya7qUQEzojf-1" source="fbqww8w87ya7qUQEzojf-10" target="fbqww8w87ya7qUQEzojf-12" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="89" y="216" as="sourcePoint" />
+            <mxPoint x="149" y="216" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-12" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="fbqww8w87ya7qUQEzojf-1" vertex="1">
+          <mxGeometry x="599" y="226" width="10" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-13" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="fbqww8w87ya7qUQEzojf-1" vertex="1">
+          <mxGeometry x="69" y="286" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-14" value="waiting(40초 x 재전송 2회)&lt;br&gt;resp_to sensor : 0x034" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;labelBackgroundColor=none;" parent="fbqww8w87ya7qUQEzojf-1" source="fbqww8w87ya7qUQEzojf-13" target="fbqww8w87ya7qUQEzojf-13" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="189" y="365.1700000000001" as="sourcePoint" />
+            <mxPoint x="109" y="365.1700000000001" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="159" y="286" />
+              <mxPoint x="159" y="361" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-15" value="Resp to sensor: 0x34(성공 OR 실패)&amp;nbsp;" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;exitPerimeter=0;entryX=1;entryY=1;entryDx=0;entryDy=-5;entryPerimeter=0;fontStyle=1;labelBackgroundColor=none;" parent="fbqww8w87ya7qUQEzojf-1" source="fbqww8w87ya7qUQEzojf-12" target="fbqww8w87ya7qUQEzojf-13" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="449" y="356" as="sourcePoint" />
+            <mxPoint x="509" y="356" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-16" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="fbqww8w87ya7qUQEzojf-1" vertex="1">
+          <mxGeometry x="69" y="457" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-17" value="Sleep &amp;amp; sensing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;labelBackgroundColor=none;" parent="fbqww8w87ya7qUQEzojf-1" source="fbqww8w87ya7qUQEzojf-16" target="fbqww8w87ya7qUQEzojf-16" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="189" y="536.1700000000001" as="sourcePoint" />
+            <mxPoint x="109" y="536.1700000000001" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="159" y="457" />
+              <mxPoint x="159" y="544" />
+              <mxPoint x="121" y="544" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-18" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="fbqww8w87ya7qUQEzojf-1" vertex="1">
+          <mxGeometry x="69" y="394" width="10" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-19" value="UDP socket Close" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;labelBackgroundColor=none;" parent="fbqww8w87ya7qUQEzojf-1" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="81" y="395" as="sourcePoint" />
+            <mxPoint x="81" y="444" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="155" y="395" />
+              <mxPoint x="155" y="443" />
+              <mxPoint x="139" y="444" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-20" value="최대 120초" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontColor=#3333FF;fontStyle=1" parent="fbqww8w87ya7qUQEzojf-1" vertex="1">
+          <mxGeometry x="35" y="218" width="31" height="158" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-21" value="1초&lt;br&gt;이내" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontColor=#3333FF;fontStyle=1" parent="fbqww8w87ya7qUQEzojf-1" vertex="1">
+          <mxGeometry x="35" y="381" width="31" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-24" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="fbqww8w87ya7qUQEzojf-1" vertex="1">
+          <mxGeometry x="69" y="625" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-25" value="Send to server: 0x33 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;exitX=1;exitY=0;exitDx=0;exitDy=5;exitPerimeter=0;labelBackgroundColor=none;" parent="fbqww8w87ya7qUQEzojf-1" source="fbqww8w87ya7qUQEzojf-24" target="fbqww8w87ya7qUQEzojf-26" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="89" y="625" as="sourcePoint" />
+            <mxPoint x="149" y="625" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-26" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="fbqww8w87ya7qUQEzojf-1" vertex="1">
+          <mxGeometry x="599" y="635" width="10" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-27" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="fbqww8w87ya7qUQEzojf-1" vertex="1">
+          <mxGeometry x="69" y="695" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-28" value="waiting(40초 x 재전송 2회)&lt;br&gt;resp_to sensor : 0x034" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;labelBackgroundColor=none;" parent="fbqww8w87ya7qUQEzojf-1" source="fbqww8w87ya7qUQEzojf-27" target="fbqww8w87ya7qUQEzojf-27" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="189" y="774.1700000000001" as="sourcePoint" />
+            <mxPoint x="109" y="774.1700000000001" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="159" y="695" />
+              <mxPoint x="159" y="770" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-29" value="Resp to sensor: 0x34(성공 OR 실패)&amp;nbsp;" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;exitPerimeter=0;entryX=1;entryY=1;entryDx=0;entryDy=-5;entryPerimeter=0;fontStyle=1;labelBackgroundColor=none;" parent="fbqww8w87ya7qUQEzojf-1" source="fbqww8w87ya7qUQEzojf-26" target="fbqww8w87ya7qUQEzojf-27" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="449" y="765" as="sourcePoint" />
+            <mxPoint x="509" y="765" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-30" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="fbqww8w87ya7qUQEzojf-1" vertex="1">
+          <mxGeometry x="69" y="866" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-31" value="Sleep &amp;amp; sensing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;labelBackgroundColor=none;" parent="fbqww8w87ya7qUQEzojf-1" source="fbqww8w87ya7qUQEzojf-30" target="fbqww8w87ya7qUQEzojf-30" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="189" y="945.1700000000001" as="sourcePoint" />
+            <mxPoint x="109" y="945.1700000000001" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="159" y="866" />
+              <mxPoint x="159" y="953" />
+              <mxPoint x="121" y="953" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-32" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" parent="fbqww8w87ya7qUQEzojf-1" vertex="1">
+          <mxGeometry x="69" y="803" width="10" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-33" value="UDP socket Close" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;labelBackgroundColor=none;" parent="fbqww8w87ya7qUQEzojf-1" edge="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="81" y="804" as="sourcePoint" />
+            <mxPoint x="81" y="853" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="155" y="804" />
+              <mxPoint x="155" y="852" />
+              <mxPoint x="139" y="853" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-34" value="최대 120초" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontColor=#3333FF;fontStyle=1" parent="fbqww8w87ya7qUQEzojf-1" vertex="1">
+          <mxGeometry x="35" y="627" width="31" height="158" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-35" value="1초&lt;br&gt;이내" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontColor=#3333FF;fontStyle=1" parent="fbqww8w87ya7qUQEzojf-1" vertex="1">
+          <mxGeometry x="35" y="790" width="31" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-39" value="&lt;span style=&quot;color: rgb(51, 51, 255); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 700; letter-spacing: normal; orphans: 2; text-align: right; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(251, 251, 251); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;마지막 데이터 전송 시간 이후로&lt;br&gt;24시간 또는 48시간 지나면&amp;nbsp;&lt;br&gt;1회 강제 데이터 전송&lt;br&gt;&lt;br&gt;&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;" parent="fbqww8w87ya7qUQEzojf-1" vertex="1">
+          <mxGeometry x="-187" y="521" width="176" height="57" as="geometry" />
+        </mxCell>
+        <mxCell id="fbqww8w87ya7qUQEzojf-38" value="" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;fontColor=#3333FF;fontStyle=1" parent="fbqww8w87ya7qUQEzojf-1" vertex="1">
+          <mxGeometry x="-14" y="450" width="79" height="174" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-22" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;opacity=50;container=0;" vertex="1" parent="1">
+          <mxGeometry x="62" y="-981" width="682" height="929" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-23" value="주차센서" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" vertex="1" parent="1">
+          <mxGeometry x="70.5" y="-882" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-24" value="서버" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" vertex="1" parent="1">
+          <mxGeometry x="610.5" y="-882" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-25" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" vertex="1" parent="1">
+          <mxGeometry x="70.5" y="-132" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="obM_EMRcNOPNHpSddX4Y-23" target="obM_EMRcNOPNHpSddX4Y-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-27" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" vertex="1" parent="1">
+          <mxGeometry x="610.5" y="-132" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="obM_EMRcNOPNHpSddX4Y-24" target="obM_EMRcNOPNHpSddX4Y-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-29" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" vertex="1" parent="1">
+          <mxGeometry x="130.5" y="-772" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-30" value="Send to server: 0x33 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;exitX=1;exitY=0;exitDx=0;exitDy=5;exitPerimeter=0;" edge="1" parent="1" source="obM_EMRcNOPNHpSddX4Y-29" target="obM_EMRcNOPNHpSddX4Y-31">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="150.5" y="-772" as="sourcePoint" />
+            <mxPoint x="210.5" y="-772" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-31" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" vertex="1" parent="1">
+          <mxGeometry x="660.5" y="-762" width="10" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-32" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" vertex="1" parent="1">
+          <mxGeometry x="130.5" y="-702" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-33" value="waiting&lt;br&gt;resp_to sensor : 0x34" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" edge="1" parent="1" source="obM_EMRcNOPNHpSddX4Y-32" target="obM_EMRcNOPNHpSddX4Y-32">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="250.5" y="-622.83" as="sourcePoint" />
+            <mxPoint x="170.5" y="-622.83" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="220.5" y="-702" />
+              <mxPoint x="220.5" y="-627" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-34" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" vertex="1" parent="1">
+          <mxGeometry x="130.5" y="-396" width="10" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-35" value="Resp to sensor: 0x34 &amp;amp; OTA send Flag set" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;exitPerimeter=0;entryX=1;entryY=1;entryDx=0;entryDy=-5;entryPerimeter=0;fontStyle=1" edge="1" parent="1" source="obM_EMRcNOPNHpSddX4Y-31" target="obM_EMRcNOPNHpSddX4Y-32">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="510.5" y="-632" as="sourcePoint" />
+            <mxPoint x="570.5" y="-632" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-36" value="Finish Send to server: 0x36 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;entryX=0;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;exitX=1;exitY=0;exitDx=0;exitDy=5;exitPerimeter=0;" edge="1" parent="1" source="obM_EMRcNOPNHpSddX4Y-34" target="obM_EMRcNOPNHpSddX4Y-37">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="150.5" y="-338" as="sourcePoint" />
+            <mxPoint x="630.5" y="-413" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-37" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" vertex="1" parent="1">
+          <mxGeometry x="660.5" y="-372" width="10" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-38" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" vertex="1" parent="1">
+          <mxGeometry x="130.5" y="-290" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-39" value="Sleep &amp;amp; sensing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" edge="1" parent="1" source="obM_EMRcNOPNHpSddX4Y-38" target="obM_EMRcNOPNHpSddX4Y-38">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="250.5" y="-210.82999999999993" as="sourcePoint" />
+            <mxPoint x="170.5" y="-210.82999999999993" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="220.5" y="-290" />
+              <mxPoint x="220.5" y="-203" />
+              <mxPoint x="182.5" y="-203" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-40" value="&lt;h1&gt;주차센서 NB-IoT version 서버통신 시나리오&lt;/h1&gt;&lt;h1 style=&quot;border-color: var(--border-color);&quot;&gt;modified:2024.05.23&lt;/h1&gt;" style="text;html=1;strokeColor=none;fillColor=none;spacing=5;spacingTop=-20;whiteSpace=wrap;overflow=hidden;rounded=0;container=0;" vertex="1" parent="1">
+          <mxGeometry x="67.5" y="-980" width="665" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-41" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" vertex="1" parent="1">
+          <mxGeometry x="130.5" y="-357" width="10" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-42" value="TCP socket Close" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" edge="1" parent="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="142.5" y="-356" as="sourcePoint" />
+            <mxPoint x="142.5" y="-307" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="216.5" y="-356" />
+              <mxPoint x="216.5" y="-308" />
+              <mxPoint x="200.5" y="-307" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-43" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" vertex="1" parent="1">
+          <mxGeometry x="130.5" y="-591" width="10" height="178" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-44" value="OTA FLAG &quot;1&quot; check success" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" edge="1" parent="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="142.5" y="-590" as="sourcePoint" />
+            <mxPoint x="142.5" y="-541" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="216.5" y="-590" />
+              <mxPoint x="216.5" y="-542" />
+              <mxPoint x="200.5" y="-541" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-45" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" vertex="1" parent="1">
+          <mxGeometry x="660.5" y="-510" width="10" height="101" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-46" value="waiting&lt;br&gt;OTA resp_to sensor : 0x35" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" edge="1" parent="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="140.5" y="-514" as="sourcePoint" />
+            <mxPoint x="140.5" y="-464" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="220.5" y="-514" />
+              <mxPoint x="220.5" y="-464" />
+              <mxPoint x="178.5" y="-464" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-47" value="OTA Request to sensor: 0x35&amp;nbsp;" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1" edge="1" parent="1" source="obM_EMRcNOPNHpSddX4Y-45">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="510.5" y="-444" as="sourcePoint" />
+            <mxPoint x="137.5" y="-445" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-48" value="OTA Response to sensor: 0x35&amp;nbsp;" style="html=1;verticalAlign=bottom;startArrow=classic;startFill=1;endArrow=oval;startSize=8;curved=0;rounded=0;entryX=1;entryY=1;entryDx=0;entryDy=-5;entryPerimeter=0;fontStyle=1;endFill=1;exitX=0;exitY=1;exitDx=0;exitDy=-5;exitPerimeter=0;" edge="1" parent="1" source="obM_EMRcNOPNHpSddX4Y-45" target="obM_EMRcNOPNHpSddX4Y-43">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="663" y="-431" as="sourcePoint" />
+            <mxPoint x="143" y="-431" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-49" value="주차센서" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" vertex="1" parent="1">
+          <mxGeometry x="4199" y="309.5" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-50" value="Network server&lt;br&gt;(Chirpstack V4)" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" vertex="1" parent="1">
+          <mxGeometry x="4471" y="309.5" width="126" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-51" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" vertex="1" parent="1">
+          <mxGeometry x="4199" y="867.5" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="obM_EMRcNOPNHpSddX4Y-49" target="obM_EMRcNOPNHpSddX4Y-51">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-53" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" vertex="1" parent="1">
+          <mxGeometry x="4474" y="867.5" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="obM_EMRcNOPNHpSddX4Y-50" target="obM_EMRcNOPNHpSddX4Y-53">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-55" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" vertex="1" parent="1">
+          <mxGeometry x="4259" y="419.5" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-56" value="Info Send to server: 0x41&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;~&lt;/span&gt;" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;exitX=1;exitY=0;exitDx=0;exitDy=5;exitPerimeter=0;" edge="1" parent="1" source="obM_EMRcNOPNHpSddX4Y-55">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="4279" y="419.5" as="sourcePoint" />
+            <mxPoint x="4529" y="429.5" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-57" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" vertex="1" parent="1">
+          <mxGeometry x="4259" y="496.5" width="10" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-58" value="waiting....&lt;br&gt;data receive timing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" edge="1" parent="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="4269" y="646.5" as="sourcePoint" />
+            <mxPoint x="4269" y="662.5" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="4349" y="646.5" />
+              <mxPoint x="4349" y="662.5" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-59" value="Sleep &amp;amp; sensing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" edge="1" parent="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="4273" y="736.5" as="sourcePoint" />
+            <mxPoint x="4273" y="823.4999999999998" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="4353" y="736.5" />
+              <mxPoint x="4353" y="823.5" />
+              <mxPoint x="4315" y="823.5" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-60" value="Server" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;container=0;" vertex="1" parent="1">
+          <mxGeometry x="4742" y="309.5" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-61" value="" style="rounded=1;whiteSpace=wrap;html=1;container=0;" vertex="1" parent="1">
+          <mxGeometry x="4742" y="867.5" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-62" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="obM_EMRcNOPNHpSddX4Y-60" target="obM_EMRcNOPNHpSddX4Y-61">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-63" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" vertex="1" parent="1">
+          <mxGeometry x="4792" y="450.5" width="10" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-64" value="Info Send to server: 0x41&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); background-color: light-dark(#ffffff, var(--ge-dark-color, #121212));&quot;&gt;&amp;nbsp;~&lt;/span&gt;" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;exitX=1.057;exitY=0.073;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" target="obM_EMRcNOPNHpSddX4Y-63">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="4539.57" y="436.50800000000015" as="sourcePoint" />
+            <mxPoint x="4889" y="444.5" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-65" value="Finish send to sensor: 0x40 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;entryX=1;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" edge="1" parent="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="4792" y="602.5" as="sourcePoint" />
+            <mxPoint x="4539" y="612.5" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-66" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" vertex="1" parent="1">
+          <mxGeometry x="4529" y="592.5" width="10" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-67" value="send dummy: 0x37 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;" edge="1" parent="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="4270" y="624.5" as="sourcePoint" />
+            <mxPoint x="4530" y="624.5" as="targetPoint" />
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="4339" y="624.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-68" value="Finish send to sensor: 0x40 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;entryX=0.64;entryY=1.013;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="obM_EMRcNOPNHpSddX4Y-66">
+          <mxGeometry x="-0.0022" width="60" relative="1" as="geometry">
+            <mxPoint x="4562" y="643.5" as="sourcePoint" />
+            <mxPoint x="4265.400000000001" y="697.79" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-69" value="&lt;h1 style=&quot;border-color: var(--border-color);&quot;&gt;첫 부팅 시 &amp;amp; 정주기 정보 데이터 전송&lt;/h1&gt;" style="text;html=1;strokeColor=none;fillColor=none;spacing=5;spacingTop=-20;whiteSpace=wrap;overflow=hidden;rounded=0;container=0;" vertex="1" parent="1">
+          <mxGeometry x="4199" y="247.5" width="555" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-70" value="waiting....&lt;br&gt;data receive timing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" edge="1" parent="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="4269" y="583" as="sourcePoint" />
+            <mxPoint x="4269" y="599" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="4349" y="583" />
+              <mxPoint x="4349" y="599" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-71" value="send dummy: 0x37 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;" edge="1" parent="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="4269" y="498.5" as="sourcePoint" />
+            <mxPoint x="4529" y="498.5" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-72" value="waiting....&lt;br&gt;data receive timing" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;fontStyle=1;align=left;" edge="1" parent="1">
+          <mxGeometry x="-0.0022" relative="1" as="geometry">
+            <mxPoint x="4269" y="522" as="sourcePoint" />
+            <mxPoint x="4269" y="538" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="4349" y="522" />
+              <mxPoint x="4349" y="538" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-73" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" vertex="1" parent="1">
+          <mxGeometry x="4529" y="428" width="10" height="156.5" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-74" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};container=0;" vertex="1" parent="1">
+          <mxGeometry x="4797" y="555.5" width="10" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="obM_EMRcNOPNHpSddX4Y-75" value="send dummy: 0x37 ~" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;fontStyle=1;" edge="1" parent="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="4269" y="562.5" as="sourcePoint" />
+            <mxPoint x="4529" y="562.5" as="targetPoint" />
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="4338" y="562.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

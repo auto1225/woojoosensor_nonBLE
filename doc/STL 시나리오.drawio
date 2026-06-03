@@ -1,0 +1,217 @@
+<mxfile host="Electron" modified="2024-03-14T00:09:04.501Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/21.7.5 Chrome/114.0.5735.289 Electron/25.8.1 Safari/537.36" etag="FwxEIdiFUfXLCfRmC7xO" version="21.7.5" type="device">
+  <diagram name="페이지-1" id="erayTWLtdEdZ8NNCRqB6">
+    <mxGraphModel dx="2058" dy="1180" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-3" value="&lt;h1&gt;SLT 시나리오&lt;/h1&gt;&lt;p&gt;&lt;br&gt;&lt;b&gt;1. 첫 부팅 시 테스트모드 진입할 것인지 물어봄&lt;/b&gt;&lt;br&gt;- 테스트 진입 코드는&amp;nbsp; &quot;SHOW2544\r\n&quot;&lt;br&gt;- 타임아웃은 2초&amp;nbsp;&lt;br&gt;- 시간이 지나면 디버그 모드는 OFF 된다.&lt;br&gt;&amp;nbsp;&lt;br&gt;&lt;b&gt;2.&amp;nbsp; 테스트 모드는 단계별로 테스트를 진행함.&lt;/b&gt;&lt;br&gt;- 테스트목록&lt;br&gt;USART1(wireless), BLE, SPI(A121), ADC,FLASH( 설정 값 R/W),Watchdog&lt;br&gt;- 테스트 순서&lt;br&gt;&lt;b&gt;1) FLASH&lt;/b&gt;&amp;nbsp;&lt;br&gt;- 특정 값을 WRITE 함.&lt;br&gt;- WRITE한 값을 READ함.&lt;br&gt;- 마지막으로 ERASEALL 함&lt;br&gt;- 다시 읽어봐서 초기화 되었는 지 확인(0xFFFFFFFF)&amp;nbsp;&lt;br&gt;&lt;b&gt;2) BLE&amp;nbsp;&lt;/b&gt;&lt;br&gt;- BLE를 활성화 시켜서 정상적으로 켜졌는 지 확인&lt;br&gt;&amp;nbsp; -&amp;gt; &quot;Start Low Power Advertising&quot; 문구 확인&lt;br&gt;- BLE를 비활성화 시켜서 정상적으로 꺼졌는 지 확인&lt;br&gt;-&amp;gt; &quot;Successfully Stopped Advertising&quot; 문구 확인&lt;br&gt;&lt;b&gt;3) A121&lt;/b&gt;&lt;br&gt;- SENSOR를 읽어서 정상동작 확인&lt;br&gt;-&amp;gt; &quot;SENSOR READ SUCCESS&quot; 문구 확인&lt;br&gt;&lt;b&gt;4) ADC&lt;/b&gt;&lt;br&gt;ADC LOAD를 걸었을 떄 예상 출력 전압을 설정하여, 그 근사 값이 나오는 지 확인&lt;br&gt;- 3.65V 설정&lt;br&gt;- ADC 3.60 ~ 3.70V나왔을 경우 성공&lt;br&gt;&lt;b&gt;5) USART1&lt;/b&gt;&lt;br&gt;- 무선모듈에 기본 커맨드를 날려서 특정 문구가 나왔을 때 성공&lt;br&gt;-&amp;gt; NB-IoT는 &quot;BC95-G&quot;&lt;br&gt;-&amp;gt; RAK3172는 &quot;RAKwireless&quot;&lt;br&gt;&lt;b&gt;6) WatchDog&lt;/b&gt;&lt;br&gt;- Watchdog timeout은 대략 31초이며, 강제로 WDT interrupt발생시킴&lt;br&gt;-&amp;gt; 40초 이내로 &quot;Reset : IWDG&quot; 문구 출력 됬을 경우 성공&lt;br&gt;&lt;br&gt;&lt;b&gt;7) Wireless&lt;/b&gt;&lt;br&gt;- NB-IoT의 경우에는 USIM 정보를 읽을 수 있는 테스트 추가&amp;nbsp;&lt;/p&gt;&lt;p&gt;※ 특이사항&lt;br&gt;위의 테스트 기능들은 사용할 것만 선택해서 할 수 있다.&lt;/p&gt;" style="text;html=1;strokeColor=none;fillColor=none;spacing=5;spacingTop=-20;whiteSpace=wrap;overflow=hidden;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="120" y="80" width="450" height="610" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-7" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="620" y="220" width="640" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-10" value="COM01" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="700" y="230" width="60" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-11" value="Comport" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="630" y="225" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-12" value="bps" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="630" y="250" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-13" value="115200" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="700" y="255" width="60" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-19" value="" style="group" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="713" y="330" width="114" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-15" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="aiuikkfczsMdrTQoYWoQ-19" vertex="1">
+          <mxGeometry y="10" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-16" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="aiuikkfczsMdrTQoYWoQ-19" vertex="1">
+          <mxGeometry x="54" y="10" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-17" value="활성화" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="aiuikkfczsMdrTQoYWoQ-19" vertex="1">
+          <mxGeometry x="10" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-18" value="비활성화" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="aiuikkfczsMdrTQoYWoQ-19" vertex="1">
+          <mxGeometry x="64" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-20" value="" style="group" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="713" y="350" width="114" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-21" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="aiuikkfczsMdrTQoYWoQ-20" vertex="1">
+          <mxGeometry y="10" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-22" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="aiuikkfczsMdrTQoYWoQ-20" vertex="1">
+          <mxGeometry x="54" y="10" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-23" value="활성화" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="aiuikkfczsMdrTQoYWoQ-20" vertex="1">
+          <mxGeometry x="10" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-24" value="비활성화" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="aiuikkfczsMdrTQoYWoQ-20" vertex="1">
+          <mxGeometry x="64" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-25" value="" style="group" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="713" y="370" width="114" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-26" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="aiuikkfczsMdrTQoYWoQ-25" vertex="1">
+          <mxGeometry y="10" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-27" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="aiuikkfczsMdrTQoYWoQ-25" vertex="1">
+          <mxGeometry x="54" y="10" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-28" value="활성화" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="aiuikkfczsMdrTQoYWoQ-25" vertex="1">
+          <mxGeometry x="10" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-29" value="비활성화" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="aiuikkfczsMdrTQoYWoQ-25" vertex="1">
+          <mxGeometry x="64" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-30" value="" style="group" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="713" y="390" width="114" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-31" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="aiuikkfczsMdrTQoYWoQ-30" vertex="1">
+          <mxGeometry y="10" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-32" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="aiuikkfczsMdrTQoYWoQ-30" vertex="1">
+          <mxGeometry x="54" y="10" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-33" value="활성화" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="aiuikkfczsMdrTQoYWoQ-30" vertex="1">
+          <mxGeometry x="10" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-34" value="비활성화" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="aiuikkfczsMdrTQoYWoQ-30" vertex="1">
+          <mxGeometry x="64" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-35" value="" style="group" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="713" y="410" width="114" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-36" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="aiuikkfczsMdrTQoYWoQ-35" vertex="1">
+          <mxGeometry y="10" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-37" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="aiuikkfczsMdrTQoYWoQ-35" vertex="1">
+          <mxGeometry x="54" y="10" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-38" value="활성화" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="aiuikkfczsMdrTQoYWoQ-35" vertex="1">
+          <mxGeometry x="10" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-39" value="비활성화" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="aiuikkfczsMdrTQoYWoQ-35" vertex="1">
+          <mxGeometry x="64" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-40" value="" style="group" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="713" y="430" width="114" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-41" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="aiuikkfczsMdrTQoYWoQ-40" vertex="1">
+          <mxGeometry y="10" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-42" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="aiuikkfczsMdrTQoYWoQ-40" vertex="1">
+          <mxGeometry x="54" y="10" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-43" value="활성화" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="aiuikkfczsMdrTQoYWoQ-40" vertex="1">
+          <mxGeometry x="10" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-44" value="비활성화" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="aiuikkfczsMdrTQoYWoQ-40" vertex="1">
+          <mxGeometry x="64" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-45" value="" style="group" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="713" y="450" width="114" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-46" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="aiuikkfczsMdrTQoYWoQ-45" vertex="1">
+          <mxGeometry y="10" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-47" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="aiuikkfczsMdrTQoYWoQ-45" vertex="1">
+          <mxGeometry x="54" y="10" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-48" value="활성화" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="aiuikkfczsMdrTQoYWoQ-45" vertex="1">
+          <mxGeometry x="10" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-49" value="비활성화" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="aiuikkfczsMdrTQoYWoQ-45" vertex="1">
+          <mxGeometry x="64" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-50" value="" style="group" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="713" y="470" width="114" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-51" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="aiuikkfczsMdrTQoYWoQ-50" vertex="1">
+          <mxGeometry y="10" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-52" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="aiuikkfczsMdrTQoYWoQ-50" vertex="1">
+          <mxGeometry x="54" y="10" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-53" value="활성화" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="aiuikkfczsMdrTQoYWoQ-50" vertex="1">
+          <mxGeometry x="10" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-54" value="비활성화" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="aiuikkfczsMdrTQoYWoQ-50" vertex="1">
+          <mxGeometry x="64" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-55" value="" style="group" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="713" y="490" width="114" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-56" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="aiuikkfczsMdrTQoYWoQ-55" vertex="1">
+          <mxGeometry y="10" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-57" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="aiuikkfczsMdrTQoYWoQ-55" vertex="1">
+          <mxGeometry x="54" y="10" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-58" value="활성화" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="aiuikkfczsMdrTQoYWoQ-55" vertex="1">
+          <mxGeometry x="10" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-59" value="비활성화" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="aiuikkfczsMdrTQoYWoQ-55" vertex="1">
+          <mxGeometry x="64" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-60" value="FLASH" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="630" y="330" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-61" value="BLE" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="630" y="350" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-62" value="A121" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="630" y="370" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-63" value="ADC" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="630" y="390" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-64" value="Wireless" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="630" y="410" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-65" value="WatchDog" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="630" y="430" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-66" value="예약 된 기능" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="630" y="450" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-67" value="예약 된 기능" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="630" y="470" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-68" value="예약 된 기능" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="630" y="490" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-70" value="&lt;br&gt;&lt;font color=&quot;#ff0000&quot;&gt;FLASH [OK]&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#ff0000&quot;&gt;BLE [FAIL]&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#ff0000&quot;&gt;A121 [OK]&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#ff0000&quot;&gt;ADC [OK]&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#ff0000&quot;&gt;Wireless [OK]&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#ff0000&quot;&gt;WatchDog [OK]&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;" parent="1" vertex="1">
+          <mxGeometry x="920" y="310" width="310" height="255" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-71" value="" style="group" parent="1" vertex="1" connectable="0">
+          <mxGeometry x="980" y="280" width="114" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-72" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="aiuikkfczsMdrTQoYWoQ-71" vertex="1">
+          <mxGeometry y="10" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-73" value="" style="ellipse;whiteSpace=wrap;html=1;" parent="aiuikkfczsMdrTQoYWoQ-71" vertex="1">
+          <mxGeometry x="54" y="10" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-74" value="활성화" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="aiuikkfczsMdrTQoYWoQ-71" vertex="1">
+          <mxGeometry x="10" width="40" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-75" value="비활성화" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="aiuikkfczsMdrTQoYWoQ-71" vertex="1">
+          <mxGeometry x="64" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-76" value="상세로그" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="920" y="280" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-79" value="&lt;h1&gt;주의사항&lt;/h1&gt;&lt;p&gt;실제로 테스트 할때 필요한 것&lt;br&gt;1. 최대 2초 미만으로 끝낼 것&lt;br&gt;2. 동시 2대 이상&lt;br&gt;&lt;br&gt;&lt;/p&gt;" style="text;html=1;strokeColor=none;fillColor=none;spacing=5;spacingTop=-20;whiteSpace=wrap;overflow=hidden;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="80" y="740" width="190" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="aiuikkfczsMdrTQoYWoQ-80" value="&lt;h1&gt;추가사항&lt;/h1&gt;&lt;p&gt;1. 버전정보도 표시할 것&lt;br&gt;&lt;br&gt;&lt;/p&gt;" style="text;html=1;strokeColor=none;fillColor=none;spacing=5;spacingTop=-20;whiteSpace=wrap;overflow=hidden;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="300" y="740" width="190" height="120" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

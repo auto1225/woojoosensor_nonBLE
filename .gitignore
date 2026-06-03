@@ -1,0 +1,13 @@
+Debug/
+Release/
+*.hex
+*.elf
+*.bin
+*.o
+*.d
+*.map
+*.list
+*.su
+*.cyclo
+.settings/
+.vscode/
